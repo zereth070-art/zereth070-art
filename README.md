@@ -59,7 +59,13 @@ Aprendiendo, experimentando y construyendo proyectos para mejorar como desarroll
 ## ☩ FORMACIÓN
 
 - **DAW — Desarrollo de Aplicaciones Web** (en curso): Java, Spring Boot, bases de datos y desarrollo front.
-- Aquí iré añadiendo los **cursos que vaya haciendo**.
+- Aquí iré añadiendo los **cursos que vaya haciendo:**.
+- **FreecodeCamp**:
+-  Responsive Web Design Certification: https://www.freecodecamp.org/learn/responsive-web-design-v9/
+- JavaScript Certification: https://www.freecodecamp.org/learn/javascript-v9/
+- Python Certification: https://www.freecodecamp.org/learn/python-v9/
+- **Cisco**:
+- Fundamentos de Python 1:https://www.netacad.com/es/courses/python-essentials-1?courseLang=es-XL
 - Prácticas y ejercicios: carpeta [`ejercicios/`](./ejercicios/).
 
 ---
