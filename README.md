@@ -34,6 +34,7 @@ Aprendiendo, experimentando y construyendo proyectos para mejorar como desarroll
 - HTML5
 - Thymeleaf
 - React
+- Angular
 
 **DATABASES**
 - MongoDB
@@ -51,18 +52,15 @@ Aprendiendo, experimentando y construyendo proyectos para mejorar como desarroll
 
 **[cita-previa-sede2](https://github.com/zereth070-art/cita-previa-sede2)** — Proyecto intermodular: asistente de cita previa en atención primaria (Bootstrap 5).
 
-**[productos-jdbc](https://github.com/zereth070-art/productos-jdbc)** — LogísticaApp con Spring Boot y JDBC (CRUD de productos y fabricantes).
-
-**[nexus-bootstrap-practice](https://github.com/zereth070-art/nexus-bootstrap-practice)** — Práctica de Bootstrap 5 personalizado con Sass.
+**[nexus-Disenio](https://github.com/zereth070-art/nexus-Disenio)** — Práctica de maquetación con Bootstrap 5 y Sass.
 
 ---
 
-## ☩ APRENDIENDO ACTUALMENTE
+## ☩ FORMACIÓN
 
-- Java & Spring
-- Desarrollo frontend
-- Bases de datos
-- Arquitectura y buenas prácticas de software
+- **DAW — Desarrollo de Aplicaciones Web** (en curso): Java, Spring Boot, bases de datos y desarrollo front.
+- Aquí iré añadiendo los **cursos que vaya haciendo**.
+- Prácticas y ejercicios: carpeta [`ejercicios/`](./ejercicios/).
 
 ---
 
