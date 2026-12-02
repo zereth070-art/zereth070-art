@@ -48,7 +48,6 @@ Aprendiendo, experimentando y construyendo proyectos para mejorar como desarroll
 
 ## ☩ PROYECTOS
 
-**[pccomponentes-replica](https://github.com/zereth070-art/pccomponentes-replica)** — Réplica de tienda online (React + Node/Express/MongoDB). Proyecto académico.
 
 **[cita-previa-sede2](https://github.com/zereth070-art/cita-previa-sede2)** — Proyecto intermodular: asistente de cita previa en atención primaria (Bootstrap 5).
 
