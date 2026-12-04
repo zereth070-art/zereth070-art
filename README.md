@@ -1,7 +1,7 @@
 
 
 <div align="center">
-
+![Petalos de florecillas](./assets/demo.gif)
 # ⛓ JAVIER ⛓
 
 ** DESARROLLADOR WEB EN FORMACIÓN**
