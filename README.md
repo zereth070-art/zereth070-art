@@ -1,10 +1,12 @@
 
 
 <div align="center">
-![Petalos de florecillas](./banner_github_optimizado(1).gif)
+
+<img src="./banner_github_optimizado(1).gif" alt="Pétalos de florecillas" width="100%" />
+
 # ⛓ JAVIER ⛓
 
-** DESARROLLADOR WEB EN FORMACIÓN**
+**DESARROLLADOR WEB EN FORMACIÓN**
 
 *Nunca dejar las cosas a medias*
 
